@@ -1,0 +1,50 @@
+{
+  "name": "Hotel Name", 
+  "stars": 5, // number de 1 a 5
+  "address": {
+    "street": "Street Name", 
+    "city": "City Name", 
+    "country": "Country Name" 
+  },
+  "restaurants_and_bars": [
+    {
+      "category": "Restaurant/Bar",
+      "name": "Restaurant or Bar Name",
+      "meal_types": ["Snack", "Breakfast", "Lunch", "Dinner"]
+    }
+  ],
+  "services": ["Room Rental", "Car Rental", "Spa", "Pool"],
+  "rooms": [
+    {
+      "number": "Room Number",
+      "type": "Single/Double/Queen/King",
+      "name": "Room Type Name",
+      "daily_rate": 100.00
+    }
+  ],
+  "reservations": [
+    {
+      "date_made": "YYYY-MM-DD",
+      "made_by": {
+        "guest_id": "id_card_number",
+        "credit_card_number": "Credit Card Number"
+      },
+      "guests": [
+        {
+          "guest_id": "id_card_number",
+          "room_number": "room_number",
+          "check_in_date": "YYYY-MM-DD",
+          "check_out_date": "YYYY-MM-DD",
+          "board_type": "lodging_only, bed_and_breakfast, half_board, full_board, all_inclusive"
+        }
+      ]
+    }
+  ],
+  "pricing_by_board_type": {
+    "lodging_only": "price",
+    "bed_and_breakfast": "price",
+    "half_board": "price",
+    "full_board": "price",
+    "all_inclusive": "price"
+  }
+}

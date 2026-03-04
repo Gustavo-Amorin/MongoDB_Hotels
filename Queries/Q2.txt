@@ -1,0 +1,27 @@
+[
+  {
+    $unwind:
+      {
+        path: "$restaurants_and_bars"
+      }
+  },
+  {
+    $unwind:
+      {
+        path: "$restaurants_and_bars.meal_types"
+      }
+  },
+  {
+    $match: {
+      "restaurants_and_bars.meal_types": "Dinner"
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      hotel: "$name",
+      restaurants_and_bars:
+        "$restaurants_and_bars.name"
+    }
+  }
+]

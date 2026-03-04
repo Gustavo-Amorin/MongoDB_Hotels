@@ -1,0 +1,98 @@
+[
+  {
+    $addFields: {
+      total_reservations: {
+        $size: "$reservations"
+      }
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations"
+    }
+  },
+  {
+    $addFields: {
+      total_hospedes_por_reserva: {
+        $size: "$reservations.guests"
+      }
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations.guests"
+    }
+  },
+  {
+    $addFields: {
+      "reservations.guests.stay_duration": {
+        $dateDiff: {
+          startDate: {
+            $toDate:
+              "$reservations.guests.check_in_date" 
+          },
+          endDate: {
+            $toDate:
+              "$reservations.guests.check_out_date" 
+          },
+          unit: "day"
+        }
+      }
+    }
+  },
+  {
+    $group: {
+      _id: "$_id",
+      total_guests: {
+        $sum: 1
+      },
+      total_stay_duration: {
+        $sum: "$reservations.guests.stay_duration"
+      },
+      total_reservations: {
+        $first: "$total_reservations"
+      },
+      hotel_name: {
+        $first: "$name"
+      },
+      city: {
+        $first: "$address.city"
+      },
+      country: {
+        $first: "$address.country"
+      }
+    }
+  },
+  {
+    $addFields: {
+      media_guest_per_reservation: {
+        $divide: [
+          "$total_guests",
+          "$total_reservations"
+        ]
+      },
+      media_duration_per_guest: {
+        $divide: [
+          "$total_stay_duration",
+          "$total_guests"
+        ]
+      }
+    }
+  },
+  {
+    $sort: {
+      country: 1,
+      city: 1 
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      hotel_name: 1,
+      city: 1,
+      country: 1,
+      media_guest_per_reservation: 1,
+      media_duration_per_guest: 1
+    }
+  }
+]

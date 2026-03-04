@@ -1,0 +1,111 @@
+[
+  {
+    $match: {
+      name: "Mountain Retreat"
+    }
+  },
+  {
+    $unwind: {
+      path: "$rooms"
+    }
+  },
+  {
+    $match: {
+      "rooms.type": "Family"
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations"
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations.guests"
+    }
+  },
+  {
+    $addFields: {
+      is_reserved: {
+        $cond: {
+          if: {
+            $eq: [
+              "$rooms.number",
+              "$reservations.guests.room_number"
+            ]
+          },
+          then: true,
+          else: false
+        }
+      }
+    }
+  },
+  {
+    $addFields: {
+      reserved_on_data: {
+        $cond: {
+          if: {
+            $and: [
+              {
+                $eq: ["$is_reserved", true]
+              },
+              {
+                $gte: [
+                  new Date("2025-01-06"),
+                  {
+                    $toDate:
+                      "$reservations.guests.check_in_date"
+                  }
+                ]
+              },
+              {
+                $lte: [
+                  new Date("2025-01-06"),
+                  {
+                    $toDate:
+                      "$reservations.guests.check_out_date"
+                  }
+                ]
+              }
+            ]
+          },
+          then: true,
+          else: false
+        }
+      }
+    }
+  },
+  {
+    $group: {
+      _id: "$rooms.number",
+      documents: {
+        $push: "$$ROOT"
+      },
+      hasReserved: {
+        $max: {
+          $ifNull: ["$reserved_on_data", false]
+        }
+      }
+    }
+  },
+  {
+    $match: {
+      hasReserved: false
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      room_number: "$_id",
+      name: {
+        $arrayElemAt: ["$documents.rooms.type", 0]
+      },
+      price_per_day: {
+        $arrayElemAt: [
+          "$documents.rooms.daily_rate",
+          0
+        ]
+      } 
+    }
+  }
+]

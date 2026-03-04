@@ -1,0 +1,94 @@
+[
+  {
+    $unwind: {
+      path: "$reservations"
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations.guests"
+    }
+  },
+  {
+    $addFields: {
+      total_night: {
+        $dateDiff: {
+          startDate: {
+            $dateFromString: {
+              dateString:
+                "$reservations.guests.check_in_date",
+              format: "%Y-%m-%d"
+            }
+          },
+          endDate: {
+            $dateFromString: {
+              dateString:
+                "$reservations.guests.check_out_date",
+              format: "%Y-%m-%d"
+            }
+          },
+          unit: "day"
+        }
+      }
+    }
+  },
+  {
+    $addFields: {
+      month: {
+        $month: {
+          $toDate:
+            "$reservations.guests.check_in_date"
+        }
+      }
+    }
+  },
+  {
+    $group: {
+      _id: {
+        country: "$address.country",
+        month: "$month",
+        hotel: "$name"
+      },
+      total_night: {
+        $sum: "$total_night"
+      }
+    }
+  },
+  {
+    $sort: {
+      "_id.country": 1,
+      "_id.month": 1,
+      total_nights: -1
+    }
+  },
+  {
+    $group: {
+      _id: {
+        country: "$_id.country",
+        month: "$_id.month"
+      },
+      hotel: {
+        $first: "$_id.hotel"
+      },
+      total_nights: {
+        $first: "$total_night"
+      }
+    }
+  },
+  {
+    $sort: {
+      "_id.country": 1,
+      "_id.month": 1,
+      total_nights: 1
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      country: "$_id.country",
+      month: "$_id.month",
+      hotel: "$hotel",
+      total_nights: 1
+    }
+  }
+]

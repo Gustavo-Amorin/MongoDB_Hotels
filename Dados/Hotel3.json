@@ -1,0 +1,1351 @@
+{
+    "name": "Urban Oasis",
+    "stars": 3,
+    "address": {
+        "street": "Downtown Boulevard",
+        "city": "Rio de Janeiro",
+        "country": "Brasil"
+    },
+    "restaurants_and_bars": [
+        {"category": "Coffee", "name": "Bean Haven", "meal_types": ["Snack", "Breakfast"]},
+    
+        {"category": "Bar", "name": "Nightcap Spot", "meal_types": ["Snack"]},
+        {"category": "Bar", "name": "The Evening Sip", "meal_types": ["Snack"]},
+        
+        {"category": "Pub", "name": "The King's Head", "meal_types": ["Dinner", "Snack"]},
+        
+        {"category": "Restaurant", "name": "Taste & Savour", "meal_types": ["Lunch", "Dinner"]},
+        {"category": "Restaurant", "name": "Culinary Bliss", "meal_types": ["Lunch", "Dinner"]},
+        {"category": "Restaurant", "name": "Elegant Plates", "meal_types": ["Lunch", "Dinner"]},
+        {"category": "Restaurant", "name": "Gourmet Vibes", "meal_types": ["Lunch", "Dinner"]},
+        {"category": "Restaurant", "name": "The Seasonal Table", "meal_types": ["Lunch", "Dinner"]},
+        {"category": "Restaurant", "name": "Farm to Fork", "meal_types": ["Lunch", "Dinner"]},
+        
+        {"category": "Fast Food", "name": "Grill Express", "meal_types": ["Lunch", "Dinner", "Snack"]},
+        {"category": "Fast Food", "name": "Fast Grill", "meal_types": ["Lunch", "Dinner", "Snack"]},
+        {"category": "Fast Food", "name": "Taco Grab", "meal_types": ["Lunch", "Dinner", "Snack"]},
+        {"category": "Fast Food", "name": "Bites on Wheels", "meal_types": ["Lunch", "Dinner", "Snack"]}
+    ],
+    "services": ["Car Rental", "Spa", "Pool", "Airport Shuttle", "Laundry"],
+    "rooms": [
+        {
+            "number": "301",
+            "type": "Single",
+            "name": "Economy Room",
+            "daily_rate": 80.00
+        },
+        {
+            "number": "302",
+            "type": "Single",
+            "name": "Economy Room",
+            "daily_rate": 80.00
+        },
+        {
+            "number": "303",
+            "type": "Double",
+            "name": "Standard Room",
+            "daily_rate": 100.00
+        },
+        {
+            "number": "304",
+            "type": "Double",
+            "name": "Standard Room",
+            "daily_rate": 100.00
+        },
+        {
+            "number": "305",
+            "type": "Triple",
+            "name": "Superior Room",
+            "daily_rate": 150.00
+        },
+        {
+            "number": "306",
+            "type": "Triple",
+            "name": "Superior Room",
+            "daily_rate": 150.00
+        },
+        {
+            "number": "307",
+            "type": "Family",
+            "name": "Executive Suite",
+            "daily_rate": 200.00
+        },
+        {
+            "number": "308",
+            "type": "Family",
+            "name": "Executive Suite",
+            "daily_rate": 200.00
+        },
+        {
+            "number": "309",
+            "type": "Single",
+            "name": "Luxury Room",
+            "daily_rate": 220.00
+        },
+        {
+            "number": "310",
+            "type": "Single",
+            "name": "Luxury Room",
+            "daily_rate": 220.00
+        },
+        {
+            "number": "311",
+            "type": "Double",
+            "name": "Presidential Suite",
+            "daily_rate": 300.00
+        },
+        {
+            "number": "312",
+            "type": "Double",
+            "name": "Presidential Suite",
+            "daily_rate": 300.00
+        },
+        {
+            "number": "313",
+            "type": "Triple",
+            "name": "Deluxe Room",
+            "daily_rate": 180.00
+        },
+        {
+            "number": "314",
+            "type": "Triple",
+            "name": "Deluxe Room",
+            "daily_rate": 180.00
+        },
+        {
+            "number": "315",
+            "type": "Family",
+            "name": "Imperial Suite",
+            "daily_rate": 250.00
+        },
+        {
+            "number": "316",
+            "type": "Family",
+            "name": "Imperial Suite",
+            "daily_rate": 250.00
+        },
+        {
+            "number": "317",
+            "type": "Single",
+            "name": "Premium Room",
+            "daily_rate": 170.00
+        },
+        {
+            "number": "318",
+            "type": "Single",
+            "name": "Premium Room",
+            "daily_rate": 170.00
+        },
+        {
+            "number": "319",
+            "type": "Double",
+            "name": "Royal Suite",
+            "daily_rate": 350.00
+        },
+        {
+            "number": "320",
+            "type": "Double",
+            "name": "Royal Suite",
+            "daily_rate": 350.00
+        },
+        {
+            "number": "321",
+            "type": "Triple",
+            "name": "Economy Room",
+            "daily_rate": 90.00
+        },
+        {
+            "number": "322",
+            "type": "Triple",
+            "name": "Economy Room",
+            "daily_rate": 90.00
+        },
+        {
+            "number": "323",
+            "type": "Family",
+            "name": "Standard Room",
+            "daily_rate": 120.00
+        },
+        {
+            "number": "324",
+            "type": "Family",
+            "name": "Standard Room",
+            "daily_rate": 120.00
+        },
+        {
+            "number": "325",
+            "type": "Single",
+            "name": "Superior Room",
+            "daily_rate": 130.00
+        },
+        {
+            "number": "326",
+            "type": "Single",
+            "name": "Superior Room",
+            "daily_rate": 130.00
+        },
+        {
+            "number": "327",
+            "type": "Double",
+            "name": "Executive Suite",
+            "daily_rate": 180.00
+        },
+        {
+            "number": "328",
+            "type": "Double",
+            "name": "Executive Suite",
+            "daily_rate": 180.00
+        },
+        {
+            "number": "329",
+            "type": "Triple",
+            "name": "Luxury Room",
+            "daily_rate": 250.00
+        },
+        {
+            "number": "330",
+            "type": "Triple",
+            "name": "Luxury Room",
+            "daily_rate": 250.00
+        },
+        {
+            "number": "331",
+            "type": "Family",
+            "name": "Presidential Suite",
+            "daily_rate": 400.00
+        },
+        {
+            "number": "332",
+            "type": "Family",
+            "name": "Presidential Suite",
+            "daily_rate": 400.00
+        },
+        {
+            "number": "333",
+            "type": "Single",
+            "name": "Deluxe Room",
+            "daily_rate": 150.00
+        },
+        {
+            "number": "334",
+            "type": "Single",
+            "name": "Deluxe Room",
+            "daily_rate": 150.00
+        },
+        {
+            "number": "335",
+            "type": "Double",
+            "name": "Imperial Suite",
+            "daily_rate": 220.00
+        },
+        {
+            "number": "336",
+            "type": "Double",
+            "name": "Imperial Suite",
+            "daily_rate": 220.00
+        },
+        {
+            "number": "337",
+            "type": "Triple",
+            "name": "Premium Room",
+            "daily_rate": 200.00
+        },
+        {
+            "number": "338",
+            "type": "Triple",
+            "name": "Premium Room",
+            "daily_rate": 200.00
+        },
+        {
+            "number": "339",
+            "type": "Family",
+            "name": "Royal Suite",
+            "daily_rate": 450.00
+        },
+        {
+            "number": "340",
+            "type": "Family",
+            "name": "Royal Suite",
+            "daily_rate": 450.00
+        },
+        {
+            "number": "341",
+            "type": "Single",
+            "name": "Economy Room",
+            "daily_rate": 80.00
+        },
+        {
+            "number": "342",
+            "type": "Single",
+            "name": "Economy Room",
+            "daily_rate": 80.00
+        },
+        {
+            "number": "343",
+            "type": "Double",
+            "name": "Standard Room",
+            "daily_rate": 100.00
+        },
+        {
+            "number": "344",
+            "type": "Double",
+            "name": "Standard Room",
+            "daily_rate": 100.00
+        },
+        {
+            "number": "345",
+            "type": "Triple",
+            "name": "Superior Room",
+            "daily_rate": 150.00
+        },
+        {
+            "number": "346",
+            "type": "Triple",
+            "name": "Superior Room",
+            "daily_rate": 150.00
+        }
+    ],
+    "reservations": [
+        {
+            "date_made": "2025-01-10",
+            "made_by": {
+                "guest_id": "ID78902",
+                "credit_card_number": "301234567890"
+            },
+            "guests": [
+                {
+                "guest_id": "ID78902",
+                "room_number": "307",
+                "check_in_date": "2025-01-15",
+                "check_out_date": "2025-01-20",
+                "board_type": "full_board"
+                },
+                {
+                "guest_id": "ID89013",
+                "room_number": "307",
+                "check_in_date": "2025-01-15",
+                "check_out_date": "2025-01-20",
+                "board_type": "half_board"
+                },
+                {
+                "guest_id": "ID90124",
+                "room_number": "307",
+                "check_in_date": "2025-01-15",
+                "check_out_date": "2025-01-20",
+                "board_type": "bed_and_breakfast"
+                },
+                {
+                "guest_id": "ID01235",
+                "room_number": "307",
+                "check_in_date": "2025-01-15",
+                "check_out_date": "2025-01-20",
+                "board_type": "all_inclusive"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-01-12",
+            "made_by": {
+                "guest_id": "ID89013",
+                "credit_card_number": "302345678901"
+            },
+            "guests": [
+                {
+                "guest_id": "ID89013",
+                "room_number": "304",
+                "check_in_date": "2025-01-18",
+                "check_out_date": "2025-01-22",
+                "board_type": "bed_and_breakfast"
+                },
+                {
+                "guest_id": "ID90124",
+                "room_number": "304",
+                "check_in_date": "2025-01-18",
+                "check_out_date": "2025-01-22",
+                "board_type": "half_board"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-01-15",
+            "made_by": {
+                "guest_id": "ID90124",
+                "credit_card_number": "303456789012"
+            },
+            "guests": [
+                {
+                "guest_id": "ID90124",
+                "room_number": "303",
+                "check_in_date": "2025-01-20",
+                "check_out_date": "2025-01-25",
+                "board_type": "lodging_only"
+                },
+                {
+                "guest_id": "ID01235",
+                "room_number": "303",
+                "check_in_date": "2025-01-20",
+                "check_out_date": "2025-01-25",
+                "board_type": "all_inclusive"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-01-18",
+            "made_by": {
+                "guest_id": "ID01235",
+                "credit_card_number": "304567890123"
+            },
+            "guests": [
+                {
+                "guest_id": "ID01235",
+                "room_number": "305",
+                "check_in_date": "2025-01-22",
+                "check_out_date": "2025-01-28",
+                "board_type": "half_board"
+                },
+                {
+                "guest_id": "ID12346",
+                "room_number": "305",
+                "check_in_date": "2025-01-22",
+                "check_out_date": "2025-01-28",
+                "board_type": "full_board"
+                },
+                {
+                "guest_id": "ID23458",
+                "room_number": "305",
+                "check_in_date": "2025-01-22",
+                "check_out_date": "2025-01-28",
+                "board_type": "bed_and_breakfast"
+                }
+            ]
+        },
+    
+        {
+        "date_made": "2025-02-01",
+        "made_by": {
+            "guest_id": "ID23458",
+            "credit_card_number": "306789012345"
+        },
+        "guests": [
+            {
+            "guest_id": "ID23458",
+            "room_number": "306",
+            "check_in_date": "2025-02-05",
+            "check_out_date": "2025-02-10",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID34569",
+            "room_number": "306",
+            "check_in_date": "2025-02-05",
+            "check_out_date": "2025-02-10",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID45680",
+            "room_number": "306",
+            "check_in_date": "2025-02-05",
+            "check_out_date": "2025-02-10",
+            "board_type": "all_inclusive"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-02-03",
+        "made_by": {
+            "guest_id": "ID34569",
+            "credit_card_number": "307890123456"
+        },
+        "guests": [
+            {
+            "guest_id": "ID34569",
+            "room_number": "315",
+            "check_in_date": "2025-02-10",
+            "check_out_date": "2025-02-15",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID45680",
+            "room_number": "315",
+            "check_in_date": "2025-02-10",
+            "check_out_date": "2025-02-15",
+            "board_type": "lodging_only"
+            },
+            {
+            "guest_id": "ID56781",
+            "room_number": "315",
+            "check_in_date": "2025-02-10",
+            "check_out_date": "2025-02-15",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID67892",
+            "room_number": "315",
+            "check_in_date": "2025-02-10",
+            "check_out_date": "2025-02-15",
+            "board_type": "full_board"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-02-05",
+        "made_by": {
+            "guest_id": "ID56781",
+            "credit_card_number": "308901234567"
+        },
+        "guests": [
+            {
+            "guest_id": "ID56781",
+            "room_number": "301",
+            "check_in_date": "2025-02-15",
+            "check_out_date": "2025-02-20",
+            "board_type": "single"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-02-08",
+        "made_by": {
+            "guest_id": "ID67892",
+            "credit_card_number": "309012345678"
+        },
+        "guests": [
+            {
+            "guest_id": "ID67892",
+            "room_number": "321",
+            "check_in_date": "2025-02-20",
+            "check_out_date": "2025-02-25",
+            "board_type": "all_inclusive"
+            },
+            {
+            "guest_id": "ID78903",
+            "room_number": "321",
+            "check_in_date": "2025-02-20",
+            "check_out_date": "2025-02-25",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID89014",
+            "room_number": "321",
+            "check_in_date": "2025-02-20",
+            "check_out_date": "2025-02-25",
+            "board_type": "bed_and_breakfast"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-02-10",
+        "made_by": {
+            "guest_id": "ID78903",
+            "credit_card_number": "310123456789"
+        },
+        "guests": [
+            {
+            "guest_id": "ID78903",
+            "room_number": "302",
+            "check_in_date": "2025-02-25",
+            "check_out_date": "2025-02-28",
+            "board_type": "lodging_only"
+            }
+        ]
+        },
+    
+        {
+        "date_made": "2025-03-01",
+        "made_by": {
+            "guest_id": "ID23459",
+            "credit_card_number": "311234567890"
+        },
+        "guests": [
+            {
+            "guest_id": "ID23459",
+            "room_number": "307",
+            "check_in_date": "2025-03-05",
+            "check_out_date": "2025-03-10",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID34570",
+            "room_number": "307",
+            "check_in_date": "2025-03-05",
+            "check_out_date": "2025-03-10",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID45681",
+            "room_number": "307",
+            "check_in_date": "2025-03-05",
+            "check_out_date": "2025-03-10",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID56782",
+            "room_number": "307",
+            "check_in_date": "2025-03-05",
+            "check_out_date": "2025-03-10",
+            "board_type": "all_inclusive"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-03-03",
+        "made_by": {
+            "guest_id": "ID34570",
+            "credit_card_number": "312345678901"
+        },
+        "guests": [
+            {
+            "guest_id": "ID34570",
+            "room_number": "316",
+            "check_in_date": "2025-03-10",
+            "check_out_date": "2025-03-15",
+            "board_type": "lodging_only"
+            },
+            {
+            "guest_id": "ID45681",
+            "room_number": "316",
+            "check_in_date": "2025-03-10",
+            "check_out_date": "2025-03-15",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID56782",
+            "room_number": "316",
+            "check_in_date": "2025-03-10",
+            "check_out_date": "2025-03-15",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID67893",
+            "room_number": "316",
+            "check_in_date": "2025-03-10",
+            "check_out_date": "2025-03-15",
+            "board_type": "bed_and_breakfast"
+            }
+        ]
+        },
+    
+        {
+        "date_made": "2025-04-01",
+        "made_by": {
+            "guest_id": "ID56782",
+            "credit_card_number": "313456789012"
+        },
+        "guests": [
+            {
+            "guest_id": "ID56782",
+            "room_number": "323",
+            "check_in_date": "2025-04-05",
+            "check_out_date": "2025-04-10",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID67893",
+            "room_number": "323",
+            "check_in_date": "2025-04-05",
+            "check_out_date": "2025-04-10",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID78904",
+            "room_number": "323",
+            "check_in_date": "2025-04-05",
+            "check_out_date": "2025-04-10",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "323",
+            "check_in_date": "2025-04-05",
+            "check_out_date": "2025-04-10",
+            "board_type": "all_inclusive"
+            }
+        ]
+        },
+    
+        {
+        "date_made": "2025-05-01",
+        "made_by": {
+            "guest_id": "ID67893",
+            "credit_card_number": "314567890123"
+        },
+        "guests": [
+            {
+            "guest_id": "ID67893",
+            "room_number": "323",
+            "check_in_date": "2025-05-05",
+            "check_out_date": "2025-05-10",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID78904",
+            "room_number": "323",
+            "check_in_date": "2025-05-05",
+            "check_out_date": "2025-05-10",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "323",
+            "check_in_date": "2025-05-05",
+            "check_out_date": "2025-05-10",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID90126",
+            "room_number": "323",
+            "check_in_date": "2025-05-05",
+            "check_out_date": "2025-05-10",
+            "board_type": "all_inclusive"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-05-03",
+        "made_by": {
+            "guest_id": "ID78904",
+            "credit_card_number": "315678901234"
+        },
+        "guests": [
+            {
+            "guest_id": "ID78904",
+            "room_number": "327",
+            "check_in_date": "2025-05-10",
+            "check_out_date": "2025-05-15",
+            "board_type": "lodging_only"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "327",
+            "check_in_date": "2025-05-10",
+            "check_out_date": "2025-05-15",
+            "board_type": "half_board"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-05-05",
+        "made_by": {
+            "guest_id": "ID89015",
+            "credit_card_number": "316789012345"
+        },
+        "guests": [
+            {
+            "guest_id": "ID89015",
+            "room_number": "325",
+            "check_in_date": "2025-05-15",
+            "check_out_date": "2025-05-20",
+            "board_type": "single"
+            }
+        ]
+        },
+    
+        {
+        "date_made": "2025-06-01",
+        "made_by": {
+            "guest_id": "ID89015",
+            "credit_card_number": "317890123456"
+        },
+        "guests": [
+            {
+            "guest_id": "ID89015",
+            "room_number": "327",
+            "check_in_date": "2025-06-05",
+            "check_out_date": "2025-06-10",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID90126",
+            "room_number": "327",
+            "check_in_date": "2025-06-05",
+            "check_out_date": "2025-06-10",
+            "board_type": "half_board"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-06-03",
+        "made_by": {
+            "guest_id": "ID90126",
+            "credit_card_number": "318901234567"
+        },
+        "guests": [
+            {
+            "guest_id": "ID90126",
+            "room_number": "328",
+            "check_in_date": "2025-06-10",
+            "check_out_date": "2025-06-15",
+            "board_type": "lodging_only"
+            },
+            {
+            "guest_id": "ID78904",
+            "room_number": "328",
+            "check_in_date": "2025-06-10",
+            "check_out_date": "2025-06-15",
+            "board_type": "all_inclusive"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-06-05",
+        "made_by": {
+            "guest_id": "ID78904",
+            "credit_card_number": "319012345678"
+        },
+        "guests": [
+            {
+            "guest_id": "ID78904",
+            "room_number": "329",
+            "check_in_date": "2025-06-15",
+            "check_out_date": "2025-06-20",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "329",
+            "check_in_date": "2025-06-15",
+            "check_out_date": "2025-06-20",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID90126",
+            "room_number": "329",
+            "check_in_date": "2025-06-15",
+            "check_out_date": "2025-06-20",
+            "board_type": "bed_and_breakfast"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-06-07",
+        "made_by": {
+            "guest_id": "ID90126",
+            "credit_card_number": "320123456789"
+        },
+        "guests": [
+            {
+            "guest_id": "ID90126",
+            "room_number": "330",
+            "check_in_date": "2025-06-20",
+            "check_out_date": "2025-06-25",
+            "board_type": "all_inclusive"
+            },
+            {
+            "guest_id": "ID78904",
+            "room_number": "330",
+            "check_in_date": "2025-06-20",
+            "check_out_date": "2025-06-25",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "330",
+            "check_in_date": "2025-06-20",
+            "check_out_date": "2025-06-25",
+            "board_type": "lodging_only"
+            }
+        ]
+        },
+    
+        {
+        "date_made": "2025-07-01",
+        "made_by": {
+            "guest_id": "ID89015",
+            "credit_card_number": "321234567890"
+        },
+        "guests": [
+            {
+            "guest_id": "ID89015",
+            "room_number": "309",
+            "check_in_date": "2025-07-05",
+            "check_out_date": "2025-07-10",
+            "board_type": "single"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-07-03",
+        "made_by": {
+            "guest_id": "ID78904",
+            "credit_card_number": "322345678901"
+        },
+        "guests": [
+            {
+            "guest_id": "ID78904",
+            "room_number": "315",
+            "check_in_date": "2025-07-10",
+            "check_out_date": "2025-07-15",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "315",
+            "check_in_date": "2025-07-10",
+            "check_out_date": "2025-07-15",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID90126",
+            "room_number": "315",
+            "check_in_date": "2025-07-10",
+            "check_out_date": "2025-07-15",
+            "board_type": "bed_and_breakfast"
+            },
+            {
+            "guest_id": "ID23456",
+            "room_number": "315",
+            "check_in_date": "2025-07-10",
+            "check_out_date": "2025-07-15",
+            "board_type": "all_inclusive"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-07-05",
+        "made_by": {
+            "guest_id": "ID90126",
+            "credit_card_number": "323456789012"
+        },
+        "guests": [
+            {
+            "guest_id": "ID90126",
+            "room_number": "337",
+            "check_in_date": "2025-07-15",
+            "check_out_date": "2025-07-20",
+            "board_type": "lodging_only"
+            },
+            {
+            "guest_id": "ID78904",
+            "room_number": "337",
+            "check_in_date": "2025-07-15",
+            "check_out_date": "2025-07-20",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID89015",
+            "room_number": "337",
+            "check_in_date": "2025-07-15",
+            "check_out_date": "2025-07-20",
+            "board_type": "full_board"
+            }
+        ]
+        },
+    
+        {
+        "date_made": "2025-08-01",
+        "made_by": {
+            "guest_id": "ID89015",
+            "credit_card_number": "324567890123"
+        },
+        "guests": [
+            {
+            "guest_id": "ID89015",
+            "room_number": "337",
+            "check_in_date": "2025-08-05",
+            "check_out_date": "2025-08-10",
+            "board_type": "full_board"
+            },
+            {
+            "guest_id": "ID90126",
+            "room_number": "337",
+            "check_in_date": "2025-08-05",
+            "check_out_date": "2025-08-10",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID23456",
+            "room_number": "337",
+            "check_in_date": "2025-08-05",
+            "check_out_date": "2025-08-10",
+            "board_type": "bed_and_breakfast"
+            }
+        ]
+        },
+        {
+        "date_made": "2025-08-03",
+        "made_by": {
+            "guest_id": "ID90126",
+            "credit_card_number": "325678901234"
+        },
+        "guests": [
+            {
+            "guest_id": "ID90126",
+            "room_number": "338",
+            "check_in_date": "2025-08-10",
+            "check_out_date": "2025-08-15",
+            "board_type": "lodging_only"
+            },
+            {
+            "guest_id": "ID78904",
+            "room_number": "338",
+            "check_in_date": "2025-08-10",
+            "check_out_date": "2025-08-15",
+            "board_type": "half_board"
+            },
+            {
+            "guest_id": "ID23458",
+            "room_number": "338",
+            "check_in_date": "2025-08-10",
+            "check_out_date": "2025-08-15",
+            "board_type": "full_board"
+            }
+        ]
+        },
+    
+        {
+            "date_made": "2025-08-25",
+            "made_by": {
+                "guest_id": "ID78902",
+                "credit_card_number": "301-1234567812345678"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID78902",
+                    "room_number": "307",
+                    "check_in_date": "2025-09-01",
+                    "check_out_date": "2025-09-10",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID89013",
+                    "room_number": "307",
+                    "check_in_date": "2025-09-01",
+                    "check_out_date": "2025-09-10",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID90124",
+                    "room_number": "307",
+                    "check_in_date": "2025-09-01",
+                    "check_out_date": "2025-09-10",
+                    "board_type": "full_board"
+                },
+                {
+                    "guest_id": "ID01235",
+                    "room_number": "307",
+                    "check_in_date": "2025-09-01",
+                    "check_out_date": "2025-09-10",
+                    "board_type": "all_inclusive"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-08-26",
+            "made_by": {
+                "guest_id": "ID89013",
+                "credit_card_number": "302-2345678923456789"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID89013",
+                    "room_number": "311",
+                    "check_in_date": "2025-09-05",
+                    "check_out_date": "2025-09-12",
+                    "board_type": "lodging_only"
+                },
+                {
+                    "guest_id": "ID90124",
+                    "room_number": "311",
+                    "check_in_date": "2025-09-05",
+                    "check_out_date": "2025-09-12",
+                    "board_type": "bed_and_breakfast"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-08-27",
+            "made_by": {
+                "guest_id": "ID90124",
+                "credit_card_number": "303-3456789034567890"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID90124",
+                    "room_number": "315",
+                    "check_in_date": "2025-09-10",
+                    "check_out_date": "2025-09-20",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID01235",
+                    "room_number": "315",
+                    "check_in_date": "2025-09-10",
+                    "check_out_date": "2025-09-20",
+                    "board_type": "full_board"
+                },
+                {
+                    "guest_id": "ID12346",
+                    "room_number": "315",
+                    "check_in_date": "2025-09-10",
+                    "check_out_date": "2025-09-20",
+                    "board_type": "all_inclusive"
+                },
+                {
+                    "guest_id": "ID23458",
+                    "room_number": "315",
+                    "check_in_date": "2025-09-10",
+                    "check_out_date": "2025-09-20",
+                    "board_type": "bed_and_breakfast"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-08-28",
+            "made_by": {
+                "guest_id": "ID01235",
+                "credit_card_number": "304-4567890145678901"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID01235",
+                    "room_number": "321",
+                    "check_in_date": "2025-09-15",
+                    "check_out_date": "2025-09-25",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID12346",
+                    "room_number": "321",
+                    "check_in_date": "2025-09-15",
+                    "check_out_date": "2025-09-25",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID23458",
+                    "room_number": "321",
+                    "check_in_date": "2025-09-15",
+                    "check_out_date": "2025-09-25",
+                    "board_type": "full_board"
+                }
+            ]
+        },
+    
+        {
+            "date_made": "2025-09-10",
+            "made_by": {
+                "guest_id": "ID12346",
+                "credit_card_number": "305-5678901256789012"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID12346",
+                    "room_number": "329",
+                    "check_in_date": "2025-10-01",
+                    "check_out_date": "2025-10-10",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID23458",
+                    "room_number": "329",
+                    "check_in_date": "2025-10-01",
+                    "check_out_date": "2025-10-10",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID34569",
+                    "room_number": "329",
+                    "check_in_date": "2025-10-01",
+                    "check_out_date": "2025-10-10",
+                    "board_type": "full_board"
+                }
+            ]
+        },
+    
+        {
+            "date_made": "2025-10-15",
+            "made_by": {
+                "guest_id": "ID23458",
+                "credit_card_number": "306-6789012367890123"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID23458",
+                    "room_number": "337",
+                    "check_in_date": "2025-11-01",
+                    "check_out_date": "2025-11-07",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID34569",
+                    "room_number": "337",
+                    "check_in_date": "2025-11-01",
+                    "check_out_date": "2025-11-07",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID45680",
+                    "room_number": "337",
+                    "check_in_date": "2025-11-01",
+                    "check_out_date": "2025-11-07",
+                    "board_type": "full_board"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-10-16",
+            "made_by": {
+                "guest_id": "ID34569",
+                "credit_card_number": "307-7890123478901234"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID34569",
+                    "room_number": "323",
+                    "check_in_date": "2025-11-10",
+                    "check_out_date": "2025-11-20",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID45680",
+                    "room_number": "323",
+                    "check_in_date": "2025-11-10",
+                    "check_out_date": "2025-11-20",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID56781",
+                    "room_number": "323",
+                    "check_in_date": "2025-11-10",
+                    "check_out_date": "2025-11-20",
+                    "board_type": "full_board"
+                },
+                {
+                    "guest_id": "ID67892",
+                    "room_number": "323",
+                    "check_in_date": "2025-11-10",
+                    "check_out_date": "2025-11-20",
+                    "board_type": "all_inclusive"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-10-17",
+            "made_by": {
+                "guest_id": "ID45680",
+                "credit_card_number": "308-8901234589012345"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID45680",
+                    "room_number": "321",
+                    "check_in_date": "2025-11-15",
+                    "check_out_date": "2025-11-22",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID56781",
+                    "room_number": "321",
+                    "check_in_date": "2025-11-15",
+                    "check_out_date": "2025-11-22",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID67892",
+                    "room_number": "321",
+                    "check_in_date": "2025-11-15",
+                    "check_out_date": "2025-11-22",
+                    "board_type": "full_board"
+                }
+            ]
+        },
+    
+        {
+            "date_made": "2025-11-10",
+            "made_by": {
+                "guest_id": "ID56781",
+                "credit_card_number": "309-9012345690123456"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID56781",
+                    "room_number": "339",
+                    "check_in_date": "2025-12-01",
+                    "check_out_date": "2025-12-10",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID67892",
+                    "room_number": "339",
+                    "check_in_date": "2025-12-01",
+                    "check_out_date": "2025-12-10",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID78902",
+                    "room_number": "339",
+                    "check_in_date": "2025-12-01",
+                    "check_out_date": "2025-12-10",
+                    "board_type": "full_board"
+                },
+                {
+                    "guest_id": "ID89013",
+                    "room_number": "339",
+                    "check_in_date": "2025-12-01",
+                    "check_out_date": "2025-12-10",
+                    "board_type": "all_inclusive"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-11-11",
+            "made_by": {
+                "guest_id": "ID67892",
+                "credit_card_number": "310-1234567812345678"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID67892",
+                    "room_number": "323",
+                    "check_in_date": "2025-12-05",
+                    "check_out_date": "2025-12-15",
+                    "board_type": "bed_and_breakfast"
+                },
+                {
+                    "guest_id": "ID78902",
+                    "room_number": "323",
+                    "check_in_date": "2025-12-05",
+                    "check_out_date": "2025-12-15",
+                    "board_type": "half_board"
+                },
+                {
+                    "guest_id": "ID89013",
+                    "room_number": "323",
+                    "check_in_date": "2025-12-05",
+                    "check_out_date": "2025-12-15",
+                    "board_type": "full_board"
+                },
+                {
+                    "guest_id": "ID90124",
+                    "room_number": "323",
+                    "check_in_date": "2025-12-05",
+                    "check_out_date": "2025-12-15",
+                    "board_type": "all_inclusive"
+                }
+            ]
+        },
+        {
+            "date_made": "2025-11-12",
+            "made_by": {
+                "guest_id": "ID78902",
+                "credit_card_number": "311-2345678923456789"
+            },
+            "guests": [
+                {
+                    "guest_id": "ID78902",
+                    "room_number": "309",
+                    "check_in_date": "2025-12-10",
+                    "check_out_date": "2025-12-15",
+                    "board_type": "lodging_only"
+                }
+            ]
+        }
+    ],
+    "pricing_by_board_type": {
+        "lodging_only": 0.0,
+        "bed_and_breakfast": 130.0,
+        "half_board": 160.0,
+        "full_board": 190.0,
+        "all_inclusive": 220.0
+    }
+  }
+  

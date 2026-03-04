@@ -1,0 +1,82 @@
+[
+  {
+    $unwind: {
+      path: "$reservations"
+    }
+  },
+  {
+    $addFields: {
+      "reservations.accompanied_by": {
+        $subtract: [
+          {
+            $size: "$reservations.guests"
+          },
+          1
+        ]
+      }
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations.guests"
+    }
+  },
+  {
+    $addFields: {
+      "reservations.duration": {
+        $dateDiff: {
+          startDate: {
+            $toDate:
+              "$reservations.guests.check_in_date"
+          },
+          endDate: {
+            $toDate:
+              "$reservations.guests.check_out_date"
+          },
+          unit: "day"
+        }
+      }
+    }
+  },
+  {
+    $lookup: {
+      from: "HOSPEDES",
+      localField: "reservations.guests.guest_id",
+      foreignField: "id_card_number",
+      as: "guests_details"
+    }
+  },
+  {
+    $unwind: {
+      path: "$guests_details"
+    }
+  },
+  {
+    $group: {
+      _id: "$guests_details.id_card_number",
+      name: {
+        $first: "$guests_details.full_name"
+      },
+      phone_number: {
+        $first: "$guests_details.phone"
+      },
+      address: {
+        $first: "$guests_details.address"
+      },
+      reservations: {
+        $push: {
+          hotel_name: "$name",
+          city: "$address.city",
+          duration: "$reservations.duration",
+          accompanied_by:
+            "$reservations.accompanied_by" 
+        }
+      }
+    }
+  },
+  {
+    $project: {
+      _id: 0
+    }
+  }
+]

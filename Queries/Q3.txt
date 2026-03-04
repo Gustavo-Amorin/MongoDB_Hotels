@@ -1,0 +1,170 @@
+[
+  {
+    $match: {
+      name: "Mountain Retreat"
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations"
+    }
+  },
+  {
+    $unwind: {
+      path: "$reservations.guests"
+    }
+  },
+  {
+    $match: {
+      "reservations.date_made": "2025-01-01"
+    }
+  },
+  {
+    $match: {
+      "reservations.made_by.guest_id": "ID78903"
+    }
+  },
+  {
+    $lookup: {
+      from: "HOSPEDES",
+      localField: "reservations.guests.guest_id",
+      foreignField: "id_card_number",
+      as: "guest_details"
+    }
+  },
+  {
+    $unwind: {
+      path: "$guest_details"
+    }
+  },
+  {
+    $addFields: {
+      rooms_details: {
+        $arrayElemAt: [
+          {
+            $filter: {
+              input: "$rooms",
+              as: "room",
+              cond: {
+                $eq: [
+                  "$$room.number",
+                  "$reservations.guests.room_number"
+                ]
+              }
+            }
+          },
+          0
+        ]
+      }
+    }
+  },
+  {
+    $addFields: {
+      price_per_night: {
+        $switch: {
+          branches: [
+            {
+              case: {
+                $eq: [
+                  "$reservations.guests.board_type",
+                  "half_board"
+                ]
+              },
+              then: {
+                $add: [
+                  230,
+                  "$rooms_details.daily_rate"
+                ]
+              }
+            },
+            {
+              case: {
+                $eq: [
+                  "$reservations.guests.board_type",
+                  "full_board"
+                ]
+              },
+              then: {
+                $add: [
+                  280,
+                  "$rooms_details.daily_rate"
+                ]
+              }
+            },
+            {
+              case: {
+                $eq: [
+                  "$reservations.guests.board_type",
+                  "bed_and_breakfast"
+                ]
+              },
+              then: {
+                $add: [
+                  180,
+                  "$rooms_details.daily_rate"
+                ]
+              }
+            },
+            {
+              case: {
+                $eq: [
+                  "$reservations.guests.board_type",
+                  "all_inclusive"
+                ]
+              },
+              then: {
+                $add: [
+                  350,
+                  "$rooms_details.daily_rate"
+                ]
+              }
+            }
+          ],
+          default: "$rooms_details.daily_rate"
+        }
+      }
+    }
+  },
+  {
+    $addFields: {
+      total_price: {
+        $multiply: [
+          {
+            $dateDiff: {
+              startDate: {
+                $dateFromString: {
+                  dateString:
+                    "$reservations.guests.check_in_date",
+                  format: "%Y-%m-%d"
+                }
+              },
+              endDate: {
+                $dateFromString: {
+                  dateString:
+                    "$reservations.guests.check_out_date",
+                  format: "%Y-%m-%d"
+                }
+              },
+              unit: "day"
+            }
+          },
+          "$price_per_night"
+        ]
+      }
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      guest_name: "$guest_details.full_name",
+      guest_bi: "$guest_details.id_card_number",
+      check_in_date:
+        "$reservations.guests.check_in_date",
+      check_out_date:
+        "$reservations.guests.check_out_date",
+      board_type:
+        "$reservations.guests.board_type",
+      total_price: 1
+    }
+  }
+]
